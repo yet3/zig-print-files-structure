@@ -1,0 +1,6 @@
+
+src/testing/3-multi-files-no-dirs/src/
+ ├─ file_1.txt
+ ├─ file_2.go
+ ├─ file_3.md
+ └─ file_4.c

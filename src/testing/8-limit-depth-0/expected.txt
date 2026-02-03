@@ -1,0 +1,8 @@
+-d 0
+src/testing/8-limit-depth-0/src/
+ ├─ dir_1/
+ ├─ dir_2/
+ ├─ dir_3/
+ ├─ dir_4/
+ ├─ root_file_1.txt
+ └─ root_file_2.txt

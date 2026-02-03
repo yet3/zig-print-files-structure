@@ -1,0 +1,19 @@
+
+src/testing/7-files-dirs-some-files/src/
+ ├─ dir_1/
+ │  ├─ dir_1_1/
+ │  └─ file_1_1.txt
+ ├─ dir_2/
+ │  └─ dir_2_1/
+ │     └─ file_2_1_1.txt
+ ├─ dir_3/
+ │  ├─ dir_3_1/
+ │  │  ├─ dir_3_1_1/
+ │  │  ├─ file_3_1_1.txt
+ │  │  └─ file_3_1_2.txt
+ │  └─ dir_3_2/
+ │     └─ file_3_2_1.txt
+ ├─ dir_4/
+ │  └─ file_4_1.txt
+ ├─ root_file_1.txt
+ └─ root_file_2.txt

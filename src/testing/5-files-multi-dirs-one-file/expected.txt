@@ -1,0 +1,10 @@
+
+src/testing/5-files-multi-dirs-one-file/src/
+ ├─ dir_1/
+ │  └─ file_1.txt
+ ├─ dir_2/
+ │  └─ file_2.txt
+ ├─ dir_3/
+ │  └─ file_3.txt
+ ├─ root_file_1.txt
+ └─ root_file_2.txt

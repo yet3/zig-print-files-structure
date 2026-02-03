@@ -1,0 +1,11 @@
+[tools]
+zig = "0.15.2"
+
+[tasks.build]
+run = "zig build -Doptimize=ReleaseSafe"
+
+[tasks.run]
+run = "zig build && ./zig-out/bin/print_files_structure"
+
+[tasks.test]
+run = "zig build test --summary all"

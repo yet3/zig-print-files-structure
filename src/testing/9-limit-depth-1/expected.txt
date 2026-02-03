@@ -1,0 +1,14 @@
+-d 1
+src/testing/9-limit-depth-1/src/
+ ├─ dir_1/
+ │  ├─ dir_1_1/
+ │  └─ file_1_1.txt
+ ├─ dir_2/
+ │  └─ dir_2_1/
+ ├─ dir_3/
+ │  ├─ dir_3_1/
+ │  └─ dir_3_2/
+ ├─ dir_4/
+ │  └─ file_4_1.txt
+ ├─ root_file_1.txt
+ └─ root_file_2.txt
